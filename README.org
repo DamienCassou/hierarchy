@@ -1,4 +1,4 @@
-* ⚠ Integration into Emas core
+* ⚠ Integration into Emacs core
 
 This project got integrated into Emacs core in release [[https://www.gnu.org/savannah-checkouts/gnu/emacs/news/NEWS.28.1][28.1]].
 Please contribute patches to Emacs core directly instead of here.
